@@ -1,0 +1,5 @@
+package com.example.trans.service;
+
+public interface TransactionService {
+
+}
